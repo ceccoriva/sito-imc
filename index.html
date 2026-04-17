@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC - La Scuola come Scoperta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-700">Scuola Secondaria IMC</h1>
+            <div class="hidden md:flex space-x-6 uppercase text-sm font-semibold">
+                <a href="#progetto" class="hover:text-blue-500">Progetto</a>
+                <a href="#offerta" class="hover:text-blue-500">Offerta</a>
+                <a href="#orario" class="hover:text-blue-500">Orario</a>
+                <a href="#pomeriggio" class="bg-blue-600 text-white px-4 py-2 rounded-full">Doposcuola</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-20 px-4 text-center">
+        <h2 class="text-5xl font-extrabold mb-4 animate__animated animate__fadeInDown">La scuola: un luogo di scoperta</h2>
+        <p class="text-xl max-w-2xl mx-auto mb-8 opacity-90">"Educare è portare l'alunno alla scoperta di sé, facendo emergere le potenzialità nascoste."</p>
+        <a href="#progetto" class="bg-white text-blue-700 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-50 transition">Inizia il viaggio</a>
+    </header>
+
+    <section id="progetto" class="container mx-auto py-20 px-6">
+        <h3 class="text-3xl font-bold text-center mb-12">I Nostri Pilastri</h3>
+        <div class="grid md:grid-cols-4 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center border-t-4 border-blue-500">
+                <div class="text-4xl mb-4">👤</div>
+                <h4 class="font-bold mb-2">Scoperta di Sé</h4>
+                <p class="text-sm text-gray-600">Far emergere le potenzialità nascoste di ogni ragazzo.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center border-t-4 border-green-500">
+                <div class="text-4xl mb-4">🌎</div>
+                <h4 class="font-bold mb-2">Scoperta della Realtà</h4>
+                <p class="text-sm text-gray-600">Aiutare a capire che in ogni cosa c'è un senso da scoprire.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center border-t-4 border-red-500">
+                <div class="text-4xl mb-4">🤝</div>
+                <h4 class="font-bold mb-2">Nel Rapporto</h4>
+                <p class="text-sm text-gray-600">Crescere insieme attraverso la relazione educativa.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center border-t-4 border-yellow-500">
+                <div class="text-4xl mb-4">📚</div>
+                <h4 class="font-bold mb-2">Nelle Discipline</h4>
+                <p class="text-sm text-gray-600">Strutturare il pensiero e orientare le scelte future.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="offerta" class="bg-blue-50 py-20 px-6">
+        <div class="container mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12">Fare per Conoscere</h3>
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <button onclick="showContent('lingue')" class="bg-blue-600 text-white px-6 py-2 rounded-lg">Lingue Straniere</button>
+                <button onclick="showContent('metodo')" class="bg-blue-600 text-white px-6 py-2 rounded-lg">Metodo di Studio</button>
+                <button onclick="showContent('laboratori')" class="bg-blue-600 text-white px-6 py-2 rounded-lg">Laboratori</button>
+            </div>
+            <div id="display-area" class="bg-white p-8 rounded-2xl shadow-xl max-w-3xl mx-auto min-h-[200px] flex items-center justify-center text-center italic">
+                Seleziona un'area per scoprire di più sulla nostra offerta formativa.
+            </div>
+        </div>
+    </section>
+
+    <section id="orario" class="container mx-auto py-20 px-6">
+        <h3 class="text-3xl font-bold text-center mb-10">Piano Orario (30 ore)</h3>
+        <div class="overflow-x-auto shadow-2xl rounded-lg">
+            <table class="w-full text-left bg-white">
+                <thead class="bg-blue-700 text-white">
+                    <tr>
+                        <th class="p-4">Materia</th>
+                        <th class="p-4 text-center">Ore Settimanali</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr><td class="p-4 font-semibold">Italiano (Metodo WRW)</td><td class="p-4 text-center">6</td></tr>
+                    <tr><td class="p-4 font-semibold">Matematica</td><td class="p-4 text-center">4</td></tr>
+                    <tr><td class="p-4 font-semibold">Inglese (con Madrelingua)</td><td class="p-4 text-center">3</td></tr>
+                    <tr><td class="p-4 font-semibold">Spagnolo</td><td class="p-4 text-center">2</td></tr>
+                    <tr class="bg-gray-100 font-bold"><td class="p-4">Totale Mattutino</td><td class="p-4 text-center">30</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 text-center">
+        <p class="mb-2 text-lg font-bold">Scuola Secondaria 1° Grado IMC</p>
+        <p class="text-sm opacity-60">Via Don Sturzo - Servizio Mensa e Studio Assistito fino alle 16:30</p>
+    </footer>
+
+    <script>
+        function showContent(type) {
+            const area = document.getElementById('display-area');
+            const data = {
+                'lingue': "<strong>Potenziamento Linguistico:</strong> 3 ore di Inglese con lettrice madrelingua e sperimentazione di Ed. Fisica in inglese. 2 ore di Spagnolo a settimana.",
+                'metodo': "<strong>Imparare a Imparare:</strong> Guidiamo i ragazzi ad acquisire un metodo di studio personalizzato per diventare autonomi nell'apprendimento.",
+                'laboratori': "<strong>Workshop:</strong> Utilizziamo il metodo 'Writing and Reading Workshop' e attività laboratoriali per trasformare la teoria in esperienza pratica."
+            };
+            area.innerHTML = `<p class='animate__animated animate__fadeIn'>${data[type]}</p>`;
+            area.classList.remove('italic');
+        }
+    </script>
+</body>
+</html>
